@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071316">
+<meta name="description" content="Harborline is a concept for intelligent maritime operations, from open ocean to connected terminal.">
+<title>Harborline — The intelligence behind every arrival</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Harborline home"><span class="mark"><i></i><i></i><i></i></span><span>harborline<span class="brand-dot">.</span></span></a>
+  <nav aria-label="Main navigation" id="navlinks"><a href="#voyage">The voyage</a><a href="#platform">Platform</a><a href="#network">Network</a></nav>
+  <div class="nav-actions"><button class="btn small" data-demo>Explore demo <span>↗</span></button><button class="menu-toggle" aria-controls="navlinks" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button></div>
+</header>
+<main id="top">
+<section class="voyage" id="voyage" aria-label="Maritime journey">
+  <div class="scene">
+    <div class="scene-photo ocean"></div><div class="scene-photo terminal"></div>
+    <canvas id="digital" aria-hidden="true"></canvas>
+    <div class="scene-shade"></div><div class="scene-grain"></div>
+    <div class="scene-header"><div><span class="signal"></span> MARITIME INTELLIGENCE</div><span id="phaseLabel">OPEN OCEAN / 01</span></div>
+    <div class="hero-content">
+      <div class="scene-copy active" data-scene="0">
+        <div class="eyebrow">From horizon to harbor</div>
+        <h1>Everything<br>moves <em>better.</em></h1>
+        <p>One connected view of every vessel, every Terminal, every moment in motion.</p>
+        <a class="btn" href="#platform">Discover the platform <span>↗</span></a>
+      </div>
+      <div class="scene-copy" data-scene="1">
+        <div class="eyebrow">Port operations</div>
+        <h2>Arrive with<br><em>precision.</em></h2>
+        <p>Connect ships, cranes and cargo into one coordinated operation — before the first container lands.</p>
+      </div>
+      <div class="scene-copy" data-scene="2">
+        <div class="eyebrow">The digital twin</div>
+        <h2>See beyond<br>the <em>surface.</em></h2>
+        <p>Turn complex infrastructure into a living operational picture. Explore what comes next.</p>
+        <a class="btn" href="#platform">Enter the simulation <span>↗</span></a>
+      </div>
+    </div>
+    <div class="hud" aria-hidden="true"><div><span class="crosshair">+</span> <span id="hudTitle">VESSEL // HL-024</span></div><strong id="hudValue">18.4 kn</strong><div class="hud-meta"><span id="hudSub">Steady heading • 061°</span><span>●</span></div><div class="hud-line"><i></i></div></div>
+    <div class="scene-bottom">
+      <div class="scroll-hint"><span class="mouse"><i></i></span><span>SCROLL TO NAVIGATE</span></div>
+      <div class="steps" aria-label="Journey chapters"><button data-step="0" class="active"><i></i>Ocean</button><button data-step="1"><i></i>Terminal</button><button data-step="2"><i></i>Intelligence</button></div>
+      <span class="counter"><b id="count">01</b> / 03</span>
+    </div>
+    <div class="scene-progress"><i></i></div>
+  </div>
+</section>
+<section class="intro section-pad" id="platform">
+  <div class="intro-top reveal"><span class="kicker"><i></i> THE PLATFORM</span><span class="mono">DESIGNED FOR A CONNECTED WORLD</span></div>
+  <div class="intro-grid reveal"><h2>Complex operations.<br><em>Clear decisions.</em></h2><p>From the moment a vessel approaches the coast, Harborline brings the flow of global logistics into focus. A single intelligence layer built for the people who keep trade moving.</p></div>
+  <div class="modules">
+    <article class="module reveal"><div class="module-icon"><span>⟡</span></div><h3>Predict arrivals</h3><p>Anticipate vessel movements and plan around changing arrival windows.</p><a href="#network">Explore routes <span>↗</span></a></article>
+    <article class="module reveal"><div class="module-icon"><span>⌗</span></div><h3>Orchestrate terminals</h3><p>Visualize container flow, berth utilization and crane activity in a connected digital twin.</p><a href="#simulator">Open terminal <span>↗</span></a></article>
+    <article class="module reveal"><div class="module-icon"><span>◎</span></div><h3>Make better calls</h3><p>Bring operational signals together to surface disruptions and prioritize action.</p><a href="#network">See network view <span>↗</span></a></article>
+  </div>
+</section>
+<section class="sim section-pad" id="simulator">
+  <div class="sim-head reveal"><div><span class="kicker"><i></i> INTERACTIVE TERMINAL</span><h2>Step inside<br><em>the operation.</em></h2></div><p>Explore a simulated port. Change the camera, inspect the terminal, and watch cargo move in real time.</p></div>
+  <div class="sim-window reveal">
+    <div class="sim-toolbar"><div><span class="signal"></span> TERMINAL / ROTTERDAM <span class="sim-tag">SIMULATED</span></div><div class="view-controls"><button class="view-btn active" data-view="0">Overview</button><button class="view-btn" data-view="1">Berth</button><button class="view-btn" data-view="2">Yard</button></div></div>
+    <div class="sim-body"><div class="sim-viewport"><canvas id="terminalCanvas" aria-label="Animated isometric port model"></canvas><div class="viewport-meta"><span>51° 57′ N / 4° 08′ E</span><span>DRAG TO ORBIT</span></div><div class="legend"><span><i></i> Cargo</span><span><i></i> Active crane</span><span><i></i> Vessel</span></div></div>
+    <aside class="metrics"><div class="metrics-title">PORT STATUS <span class="signal"></span></div><div class="metric"><span>Berth utilization</span><strong id="berth">76<small>%</small></strong><div class="meter"><i style="width:76%"></i></div></div><div class="metric"><span>Moves per hour</span><strong id="moves">128</strong><div class="spark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="metric"><span>Active cranes</span><strong id="cranes">06<small> / 08</small></strong></div><div class="sim-status"><span class="signal"></span><span>Simulation running<br><small>Illustrative live data</small></span><button id="pause" aria-label="Pause simulation">Ⅱ</button></div></aside></div>
+  </div>
+</section>
+<section class="network section-pad" id="network">
+  <div class="network-heading reveal"><div><span class="kicker"><i></i> CONNECTED NETWORK</span><h2>One ocean.<br><em>Infinite connections.</em></h2></div><p>Explore a selection of illustrative shipping corridors across the globe.</p></div>
+  <div class="network-grid reveal"><div class="globe-wrap"><canvas id="globe" aria-label="Interactive globe displaying maritime shipping routes"></canvas><div class="globe-label"><span class="signal"></span> GLOBAL ROUTE MODEL</div><div class="globe-hint">SELECT A ROUTE TO EXPLORE</div></div>
+  <div class="route-panel"><div class="route-title">MARITIME CORRIDORS</div><button class="route active" data-route="0"><span class="route-index">01</span><span><strong>Asia → Europe</strong><small>Singapore / Rotterdam</small></span><span>↗</span></button><button class="route" data-route="1"><span class="route-index">02</span><span><strong>Transatlantic</strong><small>New York / Rotterdam</small></span><span>↗</span></button><button class="route" data-route="2"><span class="route-index">03</span><span><strong>Transpacific</strong><small>Yokohama / Los Angeles</small></span><span>↗</span></button><div class="route-detail"><span>ILLUSTRATIVE ROUTE</span><strong id="routeName">Singapore → Rotterdam</strong><p id="routeDescription">Linking Southeast Asia with Northern Europe's major maritime gateways via the Indian Ocean.</p></div></div></div>
+</section>
+<section class="closing"><div class="closing-grid"></div><div class="closing-orbit"><i></i><i></i><i></i></div><div class="closing-inner reveal"><span class="kicker"><i></i> THE NEXT HORIZON</span><h2>The future is<br><em>in motion.</em></h2><p>Explore a smarter way to move the world.</p><button class="btn" data-demo>Launch the experience <span>↗</span></button></div></section>
+</main>
+<footer><div class="footer-top"><a class="brand" href="#top"><span class="mark"><i></i><i></i><i></i></span><span>harborline<span class="brand-dot">.</span></span></a><p>Maritime intelligence · Design concept</p><a href="#top" class="backtop">Back to top ↑</a></div><div class="footer-bottom"><span>© <span id="year">2026</span> Harborline.</span><span>Interactive concept — no live vessel data.</span><a href="#platform">Platform</a><a href="#network">Network</a></div></footer>
+<dialog id="demoDialog"><div class="dialog-head"><div><span class="kicker"><i></i> EXPLORE HARBORLINE</span><h2>Choose your view.</h2></div><button id="closeDemo" aria-label="Close demo">×</button></div><p>Explore the interactive concept. All operational data is simulated.</p><button class="dialog-option" data-target="#simulator"><span><strong>Terminal digital twin</strong><small>Explore cargo flow and port operations.</small></span><span>↗</span></button><button class="dialog-option" data-target="#network"><span><strong>Global shipping network</strong><small>Follow routes between major ports.</small></span><span>↗</span></button></dialog>
+<script src="script.js" defer></script>
+</body>
+</html>
