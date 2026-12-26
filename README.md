@@ -1,10 +1,16 @@
-# Harborline · Maritime logistics
+<h1 align="center">Harborline</h1>
 
-[**Start the voyage](https://djordje3002.github.io/Harborline/) · [Port simulator](https://djordje3002.github.io/Harborline/#simulator) · [Route globe](https://djordje3002.github.io/Harborline/#network) · [Run locally](#run-locally)
+<p align="center">Follow a container ship into Rotterdam, then rotate the port to see where each crane places its cargo.</p>
 
-Follow a container ship from open water to a simulated Rotterdam terminal. Rotate the port to see how cranes move cargo, then trace the voyage on a globe. The terminal and globe use two different projections drawn with JavaScript and Canvas 2D.
+<p align="center"><a href="https://djordje3002.github.io/Harborline/"><strong>Start the voyage ↗</strong></a> &nbsp; · &nbsp; JavaScript · Canvas 2D · Map projections</p>
 
 [![Harborline’s projected terminal with cargo stacks, cranes and a docked ship](port.jpg)](https://djordje3002.github.io/Harborline/#simulator)
+
+[Port simulator](https://djordje3002.github.io/Harborline/#simulator) · [Route globe](https://djordje3002.github.io/Harborline/#network) · [Run locally](#run-locally)
+
+## From quay to globe
+
+The port and globe both use Canvas 2D. In the yard, depth sorting keeps the nearest container in front. On the globe, the same idea hides the far side of the shipping route. Switch between the two views to compare them.
 
 ## Explore the terminal
 
@@ -39,3 +45,5 @@ python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
 Open [localhost on port 8000](http://127.0.0.1:8000/). No package installation or build step is required.
+
+[Start the voyage ↗](https://djordje3002.github.io/Harborline/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
